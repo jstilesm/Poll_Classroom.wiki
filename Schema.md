@@ -1,4 +1,5 @@
-Users
+# Postgres Database Schema
+## Users
 
 |  column name |  data type |  details |
 |---|---|---|
@@ -14,7 +15,7 @@ Users
 * index on email, unique: true
 * index on session_token, unique: true
 
-Question
+## Question
 
 |  column name |  data type |  details |
 |---|---|---|
@@ -26,7 +27,8 @@ Question
 
 * author_id references users
 * index on author_id
-Response
+
+## Response
 
 |  column name |  data type |  details |
 |---|---|---|

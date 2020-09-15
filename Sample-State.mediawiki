@@ -35,7 +35,7 @@
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
+        body: "Not that way",
         responder_id: 1,
         question_id: [3],
       }

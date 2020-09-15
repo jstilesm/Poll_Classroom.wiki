@@ -1,0 +1,72 @@
+{
+  entities: {
+    question: {
+      1: {
+        id: 1,
+        title: "what is the meaning of life?" ,
+        authorId: 1,
+        responseIds: [2,3],
+      },
+      2: {
+        id: 2,
+        title: "Why do people code?" ,
+        authorId: 3,
+        responseIds: [],
+      },
+      3: {
+        id: 3,
+        title: "Which way is north?",
+        authorId: 2,
+        responseIds: [1],
+      }
+    },
+    response: {
+      1: {
+        id: 1,
+        body: "Who knows",
+        responder_id: 2,
+        question_id: [1],
+      },
+      2: {
+        id: 2,
+        body: "To program well",
+        responder_id: 3,
+        question_id: [1],
+      },
+      3: {
+        id: 3,
+        body: "bluebirds are more like fruit",
+        responder_id: 1,
+        question_id: [3],
+      }
+    },
+    users: {
+      1: {
+        id: 1,
+        username: "red_tambourine",
+        authoredQuestions: [1],
+        respondedQuestionIds: [3],       
+      },
+      2: {
+        id: 2,
+        username: "blue_acorn",
+        authoredQuestions: [3],
+        respondedQuestionIds: [1],    
+      }
+      3: {
+        id: 3,
+        username: "yellow_banana",
+        authoredQuestions: [2],
+        respondedQuestionIds: [1],        
+      },
+    },
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    chirpForm: ["Chirp body cannot be blank"],
+  },
+  session: { currentUserId: 25 }
+}

@@ -10,13 +10,13 @@
 
 
  
-### These Routes parts will be vital for Auth:
+### Auth Routes:
 * /login
    * SessionForm
 * /signup
    * SessionForm
 
-### User/Index Routes
+### User/Index Routes:
 
 * /poll
    * PollIndex
@@ -29,7 +29,7 @@
 
 * An exclusive page where the "main user" can access all his own questions and linked responses that correspond to their profile
 
-### Question Routes
+### Question Routes:
 * /questions/new
    * QuestionForm
        * Form for creating a new poll/question (maybe need one route for each?)
@@ -42,7 +42,7 @@
    * QuestionForm
       * Form to edit a question
 
-### Response Routes
+### Response Routes:
 
 * /responses/new
    * ResponseForm

@@ -16,7 +16,7 @@
 * /signup
    * SessionForm
 
-### Main Routes
+### User/Index Routes
 
 * /poll
    * PollIndex
@@ -33,6 +33,7 @@
 * /questions/new
    * QuestionForm
        * Form for creating a new poll/question (maybe need one route for each?)
+
 * /questions/:questionId
    * QuestionShow
       * Route to show a question 
@@ -46,6 +47,7 @@
 * /responses/new
    * ResponseForm
       * Form to response to a given question
+
 * /responses/:responseId/edit
    * ResponseForm
       * Form to edit a response

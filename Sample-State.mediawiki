@@ -18,7 +18,6 @@
         response_limit: 1,
         group_id: 2
         authorId: 3,
-       ,
       },
     },
     possible_responses: {
@@ -54,8 +53,8 @@
         responder_id: 2,
         question_id: 1,
       },
-      2: {
-        id: 2,
+      3: {
+        id: 3,
         body: "To create wonderful things",
         responder_id: 2,
         question_id: 2,
@@ -93,7 +92,6 @@
       1: {
            id: 1,
            visitor_username: "red_tambourine",
-           
        },
        2: {
            id: 2,

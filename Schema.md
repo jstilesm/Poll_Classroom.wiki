@@ -26,6 +26,7 @@
 | title  | string  |  not null |
 | type | string | not null |
 | closed | boolean | not null |
+| response_limit| integer| not null default 1|
 | allow_unregistered | boolean | not null |
 | author_id | integer  | not null, indexed, foreign key|
 | created_at | datetime | not null |

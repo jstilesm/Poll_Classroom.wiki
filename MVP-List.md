@@ -19,10 +19,10 @@
  
 ### Web Url to Take Poll: Sep 24 (1 day)
   * Have the given link access an exclusive room
-  * Users can give this link to other users to have them answer their poll
+  * Users can give this link to visitor to have them answer their poll
   * User can deactivate this link
-  * Other users must log in to access the page
-  * Other users can change their response in the page after they make it
+  * Visitors must log in to access the page
+  * Visitors can change their response in the page after they make it
     
 ### Live-update Poll View: Sep 25,28 (2 days)
   * User can live view their poll
@@ -42,6 +42,6 @@
 
 ### Quiz(bonus) Oct 1, Oct 2 (1.5 days)
   * Add a teaching component where a user can provide a quiz and return feedback
-  * User can respond live to a participant answering a question
+  * User can respond live to a visitor answering a question
    
 

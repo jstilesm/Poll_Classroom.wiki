@@ -1,7 +1,4 @@
-# FullStack_Project
-
-
-## Project: Poll Everywhere Clone
+# MVP List
 ### Summary: 
 Poll EveryWhere is a work productivity app that connects allows hosts to hold meetings and teach classes. The app provides many tools to help the host effectively convey and receive information.
 

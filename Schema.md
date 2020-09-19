@@ -53,7 +53,7 @@
 |  id |  integer | not null, primary key  |
 | body  | string  |  not null, |
 | poll_id | integer | not null, indexed, foreign key |
-| possible_responses_id | integer | not null, indexed, foreignkey |
+| possible_responses_id | integer | not null, indexed, foreign key |
 | responder_id | integer  | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
@@ -69,7 +69,7 @@
 |---|---|---|
 |  id |  integer | not null, primary key  |
 | name  | string  |  not null, |
-| user_id | integer | not null, indexed, foreign_key |
+| user_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -84,9 +84,35 @@
 | visitor_username  | string  |  not null |
 | password_digest | string | not null | 
 | session_token | string | not null, indexed, unique |
-| user_id | integer | not null, indexed, foreign_key |
+| user_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
 * user_id references users
 
+## reports (bonus)
+
+|  column name |  data type |  details |
+|---|---|---|
+|  id |  integer | not null, primary key  |
+| response_id | integer | not null, indexed, foreign key |
+| question_id | integer | not null, indexed, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* response_id references responses
+* question_id references questions
+
+## quiz (bonus)
+
+|  column name |  data type |  details |
+|---|---|---|
+|  id |  integer | not null, primary key  |
+| group_id | string | not null, indexed, foreign key |
+| visitor_id | integer | not null, indexed, foreign key |
+| report_id | integer | not null, indexed, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* group_id references groups
+* visitor_id references visitor

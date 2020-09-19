@@ -112,7 +112,7 @@
 * response_id references responses
 * question_id references questions
 
-## quiz (bonus)
+## quizzes (bonus)
 
 |  column name |  data type |  details |
 |---|---|---|

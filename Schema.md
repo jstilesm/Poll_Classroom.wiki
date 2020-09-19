@@ -1,9 +1,10 @@
 # Postgres Database Schema
+
 ## users
 
 |  column name |  data type |  details |
 |---|---|---|
-|  id |  integer | not null, primary key  |
+|   id |  integer | not null, primary key  |
 | username  | string  |  not null, indexed, unique |
 |  email | string  | not null, indexed, unique  |
 | password_digest | string | not null | 
@@ -19,14 +20,31 @@
 
 |  column name |  data type |  details |
 |---|---|---|
-|  id |  integer | not null, primary key  |
-| title  | string  |  not null, |
-|  author_id | integer  | not null, indexed, foreign key|
+|  id |  integer | not null, primary key, indexed  |
+| title  | string  |  not null |
+| type | string | not null |
+| closed | boolean | not null |
+| author_id | integer  | not null, indexed, foreign key|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
 * author_id references users
 * index on author_id
+
+## possible_responses
+
+|  column name |  data type |  details |
+|---|---|---|
+|  id |  integer | not null, primary key, indexed  |
+| title  | string  |  not null |
+|  body | string  | not null |
+| correct | boolean | not null | 
+| question_id | integer | not null, indexed, foreign key|
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* question_id references questions
+* index on possible_responses_id
 
 ## responses
 
@@ -34,7 +52,8 @@
 |---|---|---|
 |  id |  integer | not null, primary key  |
 | body  | string  |  not null, |
-| question_id | integer | not null, indexed, foreign_key |
+| poll_id | integer | not null, indexed, foreign key |
+| possible_responses_id | integer | not null, indexed, foreignkey |
 | responder_id | integer  | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
@@ -43,3 +62,31 @@
 * index on responder_id
 * question_id references question
 * index on question_id
+
+## groups
+
+|  column name |  data type |  details |
+|---|---|---|
+|  id |  integer | not null, primary key  |
+| name  | string  |  not null, |
+| user_id | integer | not null, indexed, foreign_key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* index on groups_id
+* user_id references users
+
+## visitors 
+
+|  column name |  data type |  details |
+|---|---|---|
+|  id |  integer | not null, primary key  |
+| visitor_username  | string  |  not null |
+| password_digest | string | not null | 
+| session_token | string | not null, indexed, unique |
+| user_id | integer | not null, indexed, foreign_key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* user_id references users
+

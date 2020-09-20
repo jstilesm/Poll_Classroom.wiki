@@ -44,7 +44,7 @@
 |  column name |  data type |  details |
 |---|---|---|
 |  id |  integer | not null, primary key, indexed  |
-|  title | string  | not null |
+|  body | string  | not null |
 | correct | boolean | not null, default false | 
 | question_id | integer | not null, indexed, foreign key|
 | created_at | datetime | not null |

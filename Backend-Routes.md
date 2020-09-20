@@ -18,9 +18,26 @@
 * PATCH /api/questions/:id - edit a question/poll
 * DELETE /api/questions/:id - remove a question/poll
 
+### possible_responses
+* POST
+* PATCH
+* DELTE
+
 ### responses
 * GET /api/questions/:question_id/responses/:id - returns response for corresponding question
 * POST /api/questions/:question_id/responses - creates a response
 * PATCH /api/questions/question_id/responses/:id - edit a response
 * DELETE /api/questions/:question_id/responses - delete a response
+
+### groups
+* GET
+* POST
+* PATCH
+* DELETE
+
+### reports
+* GET
+* PATCH
+* DELETE
+
 

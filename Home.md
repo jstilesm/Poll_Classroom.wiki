@@ -1,4 +1,4 @@
-Welcome to the Class Everywhere!
+Welcome to the Poll_Classroom!
 
 A clone of [Poll EveryWhere!](https://www.polleverywhere.com/)
 

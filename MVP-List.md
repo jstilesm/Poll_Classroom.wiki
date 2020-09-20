@@ -18,7 +18,7 @@
 ### Questions: Sep 23/24 (1.5 days)
   * Users can create questions with given possible responses and a correct response
   * Users can create, edit, and delete questions they create
-  * User can set a question to belong to a particular group 
+  * User can set a question to belong to a particular group while creating their question
   * Of the Question, can edit: responses, content, title
  
 ### Web Url to Take Poll: Sep 25 (1 day)
@@ -40,15 +40,13 @@
   * User can create/edit/delete groups
   * User can set a general group to contain all their questions.
    
+## Bonus
 ### Reports(bonus) Oct 1 (1 day)
   * User is given a display of responses for a question
-  * User can display a summary of their responses to their questions.
-      * See how often the correct answer was chosen for a particular question
-      * Can sort questions by most/least responded, most/least correct
+  * User can see how often the correct answer was chosen for a particular question
+   * User can sort questions by most/least responded, most/least correct
 
-### Quiz(bonus) Oct 2 (1 day)
-  * Add a teaching component where a user can provide a quiz and return feedback
-  * A quiz will return a grade to the visitor, and return groups visitor got incorrect to tell them what to "study"
-  * User can respond live to a visitor answering a question
+
+
    
 

@@ -6,7 +6,7 @@
         title: "what is the meaning of life?" ,
         type: "multiple_answers",
         closed: false,
-        response_limit: 1,
+        responseLimit: 1,
         group_id: 1
         authorId: 1,
       },
@@ -15,8 +15,8 @@
         title: "Why do people code?" ,
         type: "text response",
         closed: false,
-        response_limit: 1,
-        group_id: 2
+        responseLimit: 1,
+        groupId: 2
         authorId: 3,
       },
     },
@@ -25,54 +25,54 @@
         id: 1,
         title: "Who knows",
         correct: false,
-        question_id: 1,
+        questionId: 1,
       },
       2: {
         id: 2,
         title: "To program well",
         correct: true,
-        question_id: 1,
+        questionId: 1,
       },
       3: {
         id: 3,
         title: "To create wonderful things",
         correct: true,
-        question_id: 2,
+        questionId: 2,
       },
     },
     responses: {
       1: {
         id: 1,
         body: "Who knows",
-        responder_id: 1,
-        question_id: 1,
+        responderId: 1,
+        questionId: 1,
       },
       2: {
         id: 2,
         body: "To program well",
-        responder_id: 2,
-        question_id: 1,
+        responderId: 2,
+        questionId: 1,
       },
       3: {
         id: 3,
         body: "To create wonderful things",
-        responder_id: 2,
-        question_id: 2,
+        responderId: 2,
+        questionId: 2,
       },
     },
     users: {
       1: {
         id: 1,
         username: "red_tambourine",
-        first_name: "John",
-        last_name: "Doe",
+        firstName: "John",
+        lastName: "Doe",
         email: "JohnDoe@yahoo.com"    
       },
       2: {
         id: 2,
         username: "blue_acorn",
-        first_name: "Jane",
-        last_name: "Doe",
+        firstName: "Jane",
+        lastName: "Doe",
         email: "JaneDoe@yahoo.com"     
       }
     },
@@ -80,30 +80,30 @@
       1: {
            id: 1,
            name: "life",
-           user_id: 1
+           userId: 1
        },
        2: {
            id: 2,
            name: "coding",
-           user_id: 2
+           userId: 2
       }
     },
     visitors: {
       1: {
            id: 1,
-           visitor_username: "red_tambourine",
+           visitorUsername: "red_tambourine",
        },
        2: {
            id: 2,
-           visitor_username: "blue_acorn
+           visitorUsername: "blue_acorn
      }
   },
     unregistered_visitors: {
-      1: {
-           id: 1,
+      4: {
+           id: 4,
        },
-       2: {
-           id: 2,
+       6: {
+           id: 6,
 
      }
   },

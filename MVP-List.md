@@ -38,6 +38,8 @@
    
 ### Group/Ungroup Questions: Sep 30 (1 day)
   * User can create/edit/delete groups
+  * User can set a group when making a question
+  * User can also set a group after a question has been made
   * User can set a general group to contain all their questions.
    
 ## Bonus

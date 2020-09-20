@@ -44,10 +44,9 @@
    
 ## Bonus
 ### Reports(bonus) Oct 1 (1 day)
-  * User is given a display of responses for a question
   * User can see how often the correct answer was chosen for a particular question
-   * User can sort questions by most/least responded, most/least correct
-
+  * User can sort questions by most/least responded, most/least correct
+  * User can view all the questions responded by a particular user, and how often they answered correctly
 
 
    

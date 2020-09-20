@@ -14,7 +14,7 @@
   * Fully style the display
   * Users can provide a temporary screen name to respond to a poll
   * Change display based off of user if logged in vs logged out
-  * User live view contains response data, their questions, and a button to live view their question
+  
 ### Questions: Sep 23/24 (1.5 days)
   * Users can create questions with given possible responses and a correct response
   * Users can create, edit, and delete questions they create
@@ -25,7 +25,7 @@
   * Have the given link access an exclusive room
   * Users can give this link to visitor to have them answer their poll
   * User can deactivate this link
-  * Visitors must log in to access the page
+  * Visitors can either log in to access page, or can be a temporary user
   * Visitors can change their response in the page after they make it
     
 ### Live-update Poll View: Sep 28,29 (2 days)
@@ -33,6 +33,8 @@
   * User can see responses as they are made live to their question
   * User can clear page, deactivate the poll, or block responses
   * Live interface allows for an example poll to render, allowing User to test
+  * User live view contains response data, their questions, and a button to live view their question
+
    
 ### Group/Ungroup Questions: Sep 30 (1 day)
   * User can create/edit/delete groups
@@ -46,6 +48,7 @@
 
 ### Quiz(bonus) Oct 2 (1 day)
   * Add a teaching component where a user can provide a quiz and return feedback
+  * A quiz will return a grade to the visitor, and return groups visitor got incorrect to tell them what to "study"
   * User can respond live to a visitor answering a question
    
 

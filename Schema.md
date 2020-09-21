@@ -11,12 +11,16 @@
 |  email | string  | not null, indexed, unique  |
 | password_digest | string | not null | 
 | session_token | string | not null, indexed, unique |
+| registerable_id | integer | indexed, foreign_key |
+| registerable_type | string | 
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
+* registerable_id and registerable_type create a polymorphic association with visitors and unregistered visitors
+
 
 ## questions
 

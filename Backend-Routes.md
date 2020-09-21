@@ -6,7 +6,7 @@
 ### users
 * GET /api/users/:user_id - returns the user information of displayed questions
 * POST /api/users - sign up
-# PATCH /api/users/:user_id - edit user account
+* PATCH /api/users/:user_id - edit user account
 
 ### session
 * POST /api/session - log in

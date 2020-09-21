@@ -11,8 +11,8 @@
 |  email | string  | not null, indexed, unique  |
 | password_digest | string | not null | 
 | session_token | string | not null, indexed, unique |
-| registerable_id | integer | indexed, foreign_key |
-| registerable_type | string | 
+| registerable_id | integer | optional, indexed, foreign_key |
+| registerable_type | string | optional |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 

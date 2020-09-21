@@ -9,8 +9,13 @@
 * PATCH /api/users/:user_id - edit user account
 
 ### unregistered_visitors
+* POST api/unregistered_visitor- create unregistered account
+* DELETE api/unregistered_visitor/:unregistered_visitor_id - delete unregistered account
 
 ### visitors
+* POST /api/users/:user_id/visitors - create participant_user
+* PATCH /api/visitors/:visitors_id - edit participant_user
+* DELETE /api/visitors/:visitors_id - delete participant_user 
 
 ### session
 * POST /api/session - log in

@@ -33,12 +33,6 @@
         correct: true,
         questionId: 1,
       },
-      3: {
-        id: 3,
-        title: "To create wonderful things",
-        correct: true,
-        questionId: 2,
-      },
     },
     responses: {
       1: {

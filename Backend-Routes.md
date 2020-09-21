@@ -8,6 +8,10 @@
 * POST /api/users - sign up
 * PATCH /api/users/:user_id - edit user account
 
+### unregistered_visitors
+
+### visitors
+
 ### session
 * POST /api/session - log in
 * DELETE /api/session - log out
@@ -20,9 +24,9 @@
 * DELETE /api/questions/:id - remove a question/poll
 
 ### possible_responses
-* POST
-* PATCH
-* DELTE
+* POST /api/questions/:question_id/possible_responses - create possible_response for a question, route is different such that the possible responses ties to the question it relates to 
+* PATCH /api/possible_reponses/:question_id - edit possible_response
+* DELTE /api/possible_responses/:question_id -delete possible_response
 
 ### responses
 * GET /api/questions/:question_id/responses/:id - returns response for corresponding question
@@ -31,14 +35,19 @@
 * DELETE /api/questions/:question_id/responses - delete a response
 
 ### groups
-* GET
-* POST
-* PATCH
-* DELETE
+* GET /api/groups - get all user's group
+* POST /api/groups/:group_id - create group
+* PATCH /api/groups/:group_id - update group
+* DELETE /api/groups/:group_id - delete group
 
-### reports
-* GET
-* PATCH
-* DELETE
+### report
+* GET /api/question_reports/reports - get report
+* PATCH /api/question_reports/reports/:report_id - update report
+* DELETE /api/question_reports/reports/:report_id - delete report
+
+### question_reports
+* GET /api/question_reports/ - get question_report
+* PATCH /api/question_reports/:question_report_id - update question_report
+* DELETE /api/question_reports/:question_report_id - delete question_report
 
 

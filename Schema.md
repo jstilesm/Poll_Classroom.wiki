@@ -11,15 +11,14 @@
 |  email | string  | not null, indexed, unique  |
 | password_digest | string | not null | 
 | session_token | string | not null, indexed, unique |
-| registerable_id | integer | optional, indexed, foreign_key |
-| registerable_type | string | optional |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
-* registerable_id and registerable_type create a polymorphic association with visitors and unregistered visitors
+
+* belongs to for responses(polymorphic)
 
 
 ## questions
@@ -66,6 +65,8 @@
 | body  | string  | |
 | question_id | integer | not null, indexed, foreign key |
 | responder_id | integer  | not null, indexed, foreign key |
+| registerable_id | integer | optional, indexed, foreign_key |
+| registerable_type | string | optional |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -74,6 +75,7 @@
 * question_id references question
 * index on question_id
 
+* registerable_id and registerable_type create a polymorphic association with visitors and users
 ## groups
 
 |  column name |  data type |  details |
@@ -98,6 +100,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
+* belongs to for responses(polymorphic)
 
 ## unregistered_visitors 
 

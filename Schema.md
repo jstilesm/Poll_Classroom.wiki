@@ -57,7 +57,7 @@
 * index on possible_responses_id
 
 
-## responses
+## text_responses
 
 |  column name |  data type |  details |
 |---|---|---|

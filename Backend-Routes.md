@@ -33,11 +33,17 @@
 * PATCH /api/possible_reponses/:question_id - edit possible_response
 * DELTE /api/possible_responses/:question_id -delete possible_response
 
-### responses
-* GET /api/questions/:question_id/responses/:id - returns response for corresponding question
-* POST /api/questions/:question_id/responses - creates a response
-* PATCH /api/questions/question_id/responses/:id - edit a response
-* DELETE /api/questions/:question_id/responses - delete a response
+### text_responses
+* GET /api/questions/:question_id/responses/:id - returns text response for corresponding question
+* POST /api/questions/:question_id/responses - creates a text response
+* PATCH /api/questions/question_id/responses/:id - edit a text response
+* DELETE /api/questions/:question_id/responses - delete a text response
+
+### mult_choice_responses
+* GET /api/questions/:question_id/responses/:id - returns mult_choice response for corresponding question
+* POST /api/questions/:question_id/responses - creates a mult_choice response
+* PATCH /api/questions/question_id/responses/:id - edit a mult_choice response
+* DELETE /api/questions/:question_id/responses - delete a mult_choice response
 
 ### groups
 * GET /api/groups - get all user's group

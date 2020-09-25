@@ -49,12 +49,12 @@
 |  id |  integer | not null, primary key, indexed  |
 |  title | string  | not null |
 | correct | boolean | not null, default false | 
-| question_id | integer | not null, indexed, foreign key|
+| registerable_id | integer | optional, indexed, foreign_key |
+| registerable_type | string | optional |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* question_id references questions
-* index on possible_responses_id
+* polymorphic association with visitors and users
 
 
 ## text_responses

@@ -28,7 +28,7 @@
 |  id |  integer | not null, primary key, indexed  |
 | title  | string  |  not null |
 | type | string | not null |
-| closed | boolean | not null default closed |
+| closed | boolean | not null default false |
 | response_limit| integer| not null default 1|
 | allow_unregistered | boolean | not null |
 | group_id | integer | not null, indexed, foreign key |

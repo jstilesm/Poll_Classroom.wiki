@@ -62,7 +62,7 @@
 |  column name |  data type |  details |
 |---|---|---|
 |  id |  integer | not null, primary key  |
-| body  | string  | |
+| body  | string  | not null|
 | question_id | integer | not null, indexed, foreign key |
 | responder_id | integer  | not null, indexed, foreign key |
 | registerable_id | integer | optional, indexed, foreign_key |

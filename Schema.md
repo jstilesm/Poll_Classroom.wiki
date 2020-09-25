@@ -42,7 +42,7 @@
 * type: single answer, multiple answers, text response, true/false
 
 
-## possible_responses
+## multiple_choice_responses
 
 |  column name |  data type |  details |
 |---|---|---|

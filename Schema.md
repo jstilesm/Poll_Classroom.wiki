@@ -30,7 +30,7 @@
 | type | string | not null |
 | closed | boolean | not null default false |
 | response_limit| integer| not null default 1|
-| allow_unregistered | boolean | not null |
+| allow_unregistered | boolean | not null default false |
 | group_id | integer | not null, indexed, foreign key |
 | author_id | integer  | not null, indexed, foreign key|
 | created_at | datetime | not null |

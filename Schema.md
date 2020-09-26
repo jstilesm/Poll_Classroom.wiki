@@ -58,7 +58,7 @@
 |---|---|---|
 |  id |  integer | not null, primary key, indexed  |
 |  title | string  | not null |
-| question_options_id | not null, indexed, foreign_key |
+| question_options_id | integer | not null, indexed, foreign_key |
 | correct | boolean | not null, default false | 
 | registerable_id | integer | optional, indexed, foreign_key |
 | registerable_type | string | optional |

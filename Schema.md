@@ -41,13 +41,24 @@
 * index on author_id
 * type: single answer, multiple answers, text response, true/false
 
+## question_options
+|  column name |  data type |  details |
+|---|---|---|
+|  id |  integer | not null, primary key, indexed  |
+| label | string | not null |
+| question_id | integer | not_null, indexed, foreign_key | 
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
-## mult_responses
+* question_id links to the questions table 
+
+## option_responses
 
 |  column name |  data type |  details |
 |---|---|---|
 |  id |  integer | not null, primary key, indexed  |
 |  title | string  | not null |
+| question_options_id | not null, indexed, foreign_key |
 | correct | boolean | not null, default false | 
 | registerable_id | integer | optional, indexed, foreign_key |
 | registerable_type | string | optional |
@@ -55,6 +66,7 @@
 | updated_at | datetime | not null |
 
 * polymorphic association with visitors and users
+* question_options_id links with question_options table
 
 
 ## text_responses
@@ -63,6 +75,7 @@
 |---|---|---|
 |  id |  integer | not null, primary key  |
 | body  | string  | not null|
+| question_id| integer | not null, indexed, foreign_key |
 | registerable_id | integer | optional, indexed, foreign_key |
 | registerable_type | string | optional |
 | created_at | datetime | not null |

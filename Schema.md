@@ -52,7 +52,7 @@
 
 * question_id links to the questions table 
 
-## option_responses
+## mult_responses
 
 |  column name |  data type |  details |
 |---|---|---|

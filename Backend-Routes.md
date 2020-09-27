@@ -45,6 +45,12 @@
 * PATCH /api/questions/question_id/responses/:id - edit a mult_choice response
 * DELETE /api/questions/:question_id/responses - delete a mult_choice response
 
+### question_options
+* GET /api/questions/:question_id/question_options/:id - returns question_option response for corresponding question
+* POST /api/questions/:question_id/question_options - creates a question_option response
+* PATCH /api/questions/question_id/question_options/:id - edit a question_option response
+* DELETE /api/questions/:question_id/question_options - delete a question_option response
+
 ### groups
 * GET /api/groups - get all user's group
 * POST /api/groups/:group_id - create group

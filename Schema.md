@@ -42,6 +42,7 @@
 * type: single answer, multiple answers, text response, true/false
 
 ## question_options
+
 |  column name |  data type |  details |
 |---|---|---|
 |  id |  integer | not null, primary key, indexed  |
@@ -87,16 +88,19 @@
 * index on question_id
 
 * registerable_id and registerable_type create a polymorphic association with visitors and users
+
 ## groups
 
 |  column name |  data type |  details |
 |---|---|---|
 |  id |  integer | not null, primary key  |
-| name  | string  |  not null, |
+| name  | string  |  not null |
+| user_id | integer | not null, indexed, foreign_key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
 * association with questions
+* belongs to user
 
 
 ## visitors 

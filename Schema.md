@@ -61,8 +61,8 @@
 |  title | string  | not null |
 | question_options_id | integer | not null, indexed, foreign_key |
 | correct | boolean | not null, default false | 
-| registerable_id | integer | optional, indexed, foreign_key |
-| registerable_type | string | optional |
+| registerable_id | integer | not null, indexed, foreign_key |
+| registerable_type | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -77,8 +77,8 @@
 |  id |  integer | not null, primary key  |
 | body  | string  | not null|
 | question_id| integer | not null, indexed, foreign_key |
-| registerable_id | integer | optional, indexed, foreign_key |
-| registerable_type | string | optional |
+| registerable_id | integer | not null, indexed, foreign_key |
+| registerable_type | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
